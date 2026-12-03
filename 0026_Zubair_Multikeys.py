@@ -1,74 +1,78 @@
-# import datetime
+import datetime
 
-# mahasiswa1 = {
-#     "nama": "Ucup Surucup",
-#     "nim": "19022001",
-#     "sks_lulus": 130,
-#     "beasiswa": False,
-#     "lahir": datetime.datetime(2001, 4, 10)  # tahun, bulan, tanggal
-# }
+mahasiswa1 = {
+    "nama": "Ucup Surucup",
+    "nim": "19022001",
+    "sks_lulus": 130,
+    "beasiswa": False,
+    "lahir": datetime.datetime(2001, 4, 10)  # tahun, bulan, tanggal
+}
 
-# mahasiswa2 = {
-#     "nama": "Azan Magrib",
-#     "nim": "19022002",
-#     "sks_lulus": 140,
-#     "beasiswa": True,
-#     "lahir": datetime.datetime(2002, 10, 10)
-# }
+mahasiswa2 = {
+    "nama": "Azan Magrib",
+    "nim": "19022002",
+    "sks_lulus": 140,
+    "beasiswa": True,
+    "lahir": datetime.datetime(2002, 10, 10)
+}
 
-# mahasiswa3 = {
-#     "nama": "Slamet Dunia Akhirat",
-#     "nim": "19022003",
-#     "sks_lulus": 100,
-#     "beasiswa": True,
-#     "lahir": datetime.datetime(1977, 5, 10)
-# }
+mahasiswa3 = {
+    "nama": "Slamet Dunia Akhirat",
+    "nim": "19022003",
+    "sks_lulus": 100,
+    "beasiswa": True,
+    "lahir": datetime.datetime(1977, 5, 10)
+}
 
-# data_mahasiswa = {
-#     "MAH001": mahasiswa1,
-#     "MAH002": mahasiswa2,
-#     "MAH003": mahasiswa3,
-# }
+data_mahasiswa = {
+    "MAH001": mahasiswa1,
+    "MAH002": mahasiswa2,
+    "MAH003": mahasiswa3,
+}
 
-# print(f"{'KEY':<6} {'Nama':<6} {'SKS':<3} {'Beasiswa':<9} {'Lahir':<10}")
-# print("-" * 50)
+print(f"{'KEY':<6} {'Nama':<6} {'SKS':<3} {'Beasiswa':<9} {'Lahir':<10}")
+print("-" * 50)
 
-# for mahasiswa in data_mahasiswa:
-#     KEY = mahasiswa
-#     NAMA = data_mahasiswa[KEY]["nama"]
-#     NIM = data_mahasiswa[KEY]["nim"]
-#     SKS = data_mahasiswa[KEY]["sks_lulus"]
-#     BEASISWA = data_mahasiswa[KEY]["beasiswa"]
-#     LAHIR = data_mahasiswa[KEY]["lahir"].strftime("%x")
-#     print(f"{KEY:<6} {NAMA:<17} {SKS:<3} {BEASISWA:<9} {LAHIR:<10}")
+for mahasiswa in data_mahasiswa:
+    KEY = mahasiswa
+    NAMA = data_mahasiswa[KEY]["nama"]
+    NIM = data_mahasiswa[KEY]["nim"]
+    SKS = data_mahasiswa[KEY]["sks_lulus"]
+    BEASISWA = data_mahasiswa[KEY]["beasiswa"]
+    LAHIR = data_mahasiswa[KEY]["lahir"].strftime("%x")
+    print(f"{KEY:<6} {NAMA:<17} {SKS:<3} {BEASISWA:<9} {LAHIR:<10}")
 
-# import datetime
+import datetime
 
-# mahasiswa_template = {
-#     "nama": "nama",
-#     "nim": "00000000",
-#     "sks_lulus": 0,
-#     "lahir": datetime.datetime(1111, 1, 11)
-# }
+mahasiswa_template = {
+    "nama": "nama",
+    "nim": "00000000",
+    "sks_lulus": 0,
+    "lahir": datetime.datetime(1111, 1, 11)
+}
 
-# data_mahasiswa = {}
+data_mahasiswa = {}
 
-# print(f"{'SELAMAT DATANG':^20}")
-# print(f"{'DATA MAHASISWA':^20}")
-# print("-" * 20)
+print(f"{'SELAMAT DATANG':^20}")
+print(f"{'DATA MAHASISWA':^20}")
+print("-" * 20)
 
-# mahasiswa = dict.fromkeys(mahasiswa_template.keys())
-# print(mahasiswa)
+mahasiswa = dict.fromkeys(mahasiswa_template.keys())
+print(mahasiswa)
 
-# mahasiswa["nama"] = input("Nama Mahasiswa: ")
-# mahasiswa["nim"] = input("NIM Mahasiswa: ")
-# mahasiswa["sks_lulus"] = int(input("SKS Lulus: "))
-# TAHUN_LAHIR = int(input("Tahun lahir (YYYY): "))
-# BULAN_LAHIR = int(input("Bulan lahir (1-12): "))
-# TANGGAL_LAHIR = int(input("Tanggal lahir (1-31): "))
-# mahasiswa["lahir"] = datetime.datetime(TAHUN_LAHIR, BULAN_LAHIR, TANGGAL_LAHIR)
+mahasiswa["nama"] = input("Nama Mahasiswa: ")
+mahasiswa["nim"] = input("NIM Mahasiswa: ")
+mahasiswa["sks_lulus"] = int(input("SKS Lulus: "))
+TAHUN_LAHIR = int(input("Tahun lahir (YYYY): "))
+BULAN_LAHIR = int(input("Bulan lahir (1-12): "))
+TANGGAL_LAHIR = int(input("Tanggal lahir (1-31): "))
+mahasiswa["lahir"] = datetime.datetime(TAHUN_LAHIR, BULAN_LAHIR, TANGGAL_LAHIR)
 
-# print(mahasiswa)
+print(mahasiswa)
+
+
+
+# PENUGASAN PRAKTIKUM
 
 import datetime
 
@@ -81,8 +85,7 @@ buku_template = {
     "status": "TERSEDIA"
 }
 
-# multi-keys: key berupa tuple (kode kategori, nomor urut)
-# nesting: value berupa dictionary berisi detail buku
+
 data_buku = {}
 
 while True:
